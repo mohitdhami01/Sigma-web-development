@@ -1,0 +1,12 @@
+.red{
+    background-color: aqua;
+    /* class is denoted with "." */
+}
+#second{
+    background-color: rgb(75, 124, 35);
+    /* Id is denoted with "#" */
+}
+.bg-me{
+    padding: 5px;
+    color: blue;
+}

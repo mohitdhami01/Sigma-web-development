@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form - Lets learn it</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Application form for Teacher Job</h1>
+    <form action="post">
+        <div>
+            <label for="username">Name :</label>
+            <input type="text" id="username" name="username" placeholder="Enter your username">
+        </div>
+        <div>
+            <label for="male">Male</label>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="female">Female</label>
+            <input type="radio" id="female" name="gender" value="female">
+        </div>
+        <div>
+            <div>
+                <label for="Write">Enter Your Comment.</label>
+            </div>
+        <textarea name="Comment" id="Write" placeholder="write your Comment" cols="20" rows="5"></textarea>
+        </div>
+        <div>
+            <label for="kal">Maths</label>
+            <input type="checkbox" id="kal" name="Subject" value="Maths">
+            <label for="cal">Physics</label>
+            <input type="checkbox" id="cal" name="Subject" value="Physics">
+            <label for="gal">Accounts</label>
+            <input type="checkbox" id="gal" name="Subject" value="Accounts">
+            <label for="jal">Biology</label>
+            <input type="checkbox" id="jal" name="Subject" value="Biology">
+            <label for="lal">Chemistry</label>
+            <input type="checkbox" id="lal" name="Subject" value="Chemistry">
+        </div>
+            <label for="fri">Select your favrouite</label>
+            <input type="button" id="fri" name="fruits">
+            <option value="apple">Apple</option>
+            <option value="Kiwi">Kiwi</option>
+            <option value="Mango">Mango</option>
+        <div>
+            <label for="sub"></label>
+            <input type="submit" id="sub" name="submit" value="Click to Submit">
+        </div>
+    </form>
+
+</body>
+
+</html>

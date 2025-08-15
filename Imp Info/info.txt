@@ -1,0 +1,11 @@
+Enteties are used for typing or showing some reserved keyword.
+        1- &lt;   It shows '<' sign in html page.
+        2- &gt;   It shows '>' sign in html page.
+        3- &nbsp;   It is used to give gaps between words.
+        4- &copy;   It shows the sign of copyright.
+
+Pre tag is used to show the exact thing which a programmer write in his code in the html web page.
+i.e, the way to write your text, exact no. of line in which you write something and those you left blank.
+
+<code> </code> tag allow user to write a complete code inside it.
+

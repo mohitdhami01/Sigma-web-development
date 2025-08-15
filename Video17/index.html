@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+</head>
+<style>
+    /* element selector  */
+    div{
+        /* color: yellow;
+        background-color: red; */
+    } 
+     /* Class Selector  */
+    .red{
+        background-color: red;
+    }
+    /* Id Selector */
+    #green{
+        background-color: green;
+    }
+    /* Child Selector  */
+    div > p{
+        background-color: purple;
+        color: red;
+    }
+    /* Decendent Selector  */
+    div p{
+        background-color: brown;
+        color: white;
+    }
+    /* Pseudo Selector  */
+    a:visited{
+        color: purple;
+    }
+    a:link{
+        color: green;
+    }
+    a:active{
+        background-color: pink;
+    }
+    a:hover{
+        background-color: yellow;
+    }
+    p:first-child{
+        background-color: yellow;
+    }
+    /* Not applicable for second child  */
+</style>
+<body>
+    <div>
+        <p>Hi, I am first Child</p>
+        <p>Hi, I am second Child</p>
+    </div>
+    <div class="red">
+        Hi, I am a div.
+    </div>
+    <div id="green">
+        Hi there, I am another div.
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellendus unde ratione animi commodi earum id a corrupti delectus! Libero quasi illo modi est.</p>
+    </div>
+    <div>
+        <a href="http://www.google.com">Go to Google</a>
+    </div>
+</body>
+</html>
